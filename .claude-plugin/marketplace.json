@@ -1,0 +1,6 @@
+{
+  "name": "native-themes",
+  "owner": { "name": "ndungx" },
+  "description": "Themes and live wallpapers painted through the app's own theme API",
+  "plugins": [{ "name": "native-themes", "source": "./" }]
+}

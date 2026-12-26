@@ -1,0 +1,6 @@
+{
+  "name": "native-themes",
+  "version": "0.3.0",
+  "description": "The themes-for-claude looks and live wallpapers, painted through the app's own theme API, picked from a strip above the prompt with /looks",
+  "types": "./types/index.d.ts"
+}
